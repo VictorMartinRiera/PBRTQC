@@ -1080,7 +1080,7 @@ pp2 <- ggplot(test_results_df, aes(x = error_type, y = sensitivity)) +
   ylim(0, max(test_results_df$sensitivity, na.rm = TRUE) * 1.1)
 
 # 3. False Positive Rate Line Plot for Test Set
-p3 <- ggplot(test_results_df, aes(x = error_type, y = false_positive_rate)) +
+pp3 <- ggplot(test_results_df, aes(x = error_type, y = false_positive_rate)) +
   geom_line(aes(group = 1), color = "red", size = 1.2) +
   geom_point(color = "red", size = 3) +
   labs(
@@ -1285,11 +1285,11 @@ cat("Optimal parameters saved to: outputMQ/optimal_parameters.csv\n")
 ggsave("outputMQ/histogram_original_result_plot.png", plot = pp_original, width = 8, height = 5, dpi = 300)
 ggsave("outputMQ/histogram_transformed_result_plot.png", plot = pp_transformed, width = 8, height = 5, dpi = 300)
 ggsave("outputMQ/histogram_clean_result_plot.png", plot = pp_clean, width = 8, height = 5, dpi = 300)
-ggsave("outputMQ/test_mnped_plot_mq.png", p1, width = 12, height = 8, dpi = 300)
-ggsave("outputMQ/test_sensitivity_plot_mq.png", p2, width = 12, height = 8, dpi = 300)
-ggsave("outputMQ/test_fpr_plot_mq.png", p3, width = 12, height = 8, dpi = 300)
+ggsave("outputMQ/test_mnped_plot_mq.png", pp1, width = 12, height = 8, dpi = 300)
+ggsave("outputMQ/test_sensitivity_plot_mq.png", pp2, width = 12, height = 8, dpi = 300)
+ggsave("outputMQ/test_fpr_plot_mq.png", pp3, width = 12, height = 8, dpi = 300)
 # Save training plots
-ggsave("outputMQ/training_mnped_plot_mq.png", p4, width = 12, height = 8, dpi = 300)
-ggsave("outputMQ/training_sensitivity_plot_mq.png", p5, width = 12, height = 8, dpi = 300)
-ggsave("outputMQ/training_fpr_plot_mq.png", p6, width = 12, height = 8, dpi = 300)
+ggsave("outputMQ/training_mnped_plot_mq.png", pp4, width = 12, height = 8, dpi = 300)
+ggsave("outputMQ/training_sensitivity_plot_mq.png", pp5, width = 12, height = 8, dpi = 300)
+ggsave("outputMQ/training_fpr_plot_mq.png", pp6, width = 12, height = 8, dpi = 300)
 
