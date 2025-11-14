@@ -55,7 +55,7 @@ run_algorithm <- function(data_path, algorithm) {
     cat("Execution error:", e$message, "\n")
   }, finally = {
     # Clean up temporary file
-    if (file.exists(temp_script)) file.remove(t emp_script)
+    if (file.exists(temp_script)) file.remove(temp_script)
   })
 }
 
